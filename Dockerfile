@@ -1,4 +1,4 @@
-FROM docker.io/library/postgres:18.6-alpine
+FROM docker.io/library/postgres:19.0-alpine
 
 ENV PGDATA=/tmp/data
 ENV LANG=C.UTF-8
